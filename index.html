@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetPing - Network Ping Tool for Android</title>
+  <meta name="description" content="NetPing is a simple Android ping tool for network engineers. Gateway ping, live latency graph, packet loss, jitter and ping history.">
+  <link rel="icon" href="assets/netping_icon_512.png" type="image/png">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0D141B;
+      color: #E6EDF3;
+      line-height: 1.6;
+    }
+    header, section, footer { padding: 24px; max-width: 920px; margin: 0 auto; }
+    .hero { text-align: center; padding-top: 64px; padding-bottom: 32px; }
+    .hero img { width: 160px; height: 160px; border-radius: 36px; }
+    h1 { font-size: 40px; margin-top: 20px; }
+    .tagline { color: #9FB3C8; font-size: 18px; margin-top: 8px; }
+    .cta { margin-top: 28px; display: inline-block; background: #22C55E; color: #06201C; padding: 14px 28px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+    .cta.disabled { background: #2B3A4A; color: #9FB3C8; }
+    h2 { font-size: 26px; margin-bottom: 16px; text-align: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: #172230; border: 1px solid #2B3A4A; border-radius: 14px; padding: 20px; }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: #5EEAD4; }
+    .card p { color: #C9D6E3; font-size: 15px; }
+    .screens { text-align: center; color: #9FB3C8; margin-top: 8px; }
+    footer { text-align: center; color: #9FB3C8; font-size: 14px; border-top: 1px solid #2B3A4A; margin-top: 48px; padding-top: 24px; padding-bottom: 48px; }
+    footer a { color: #5EEAD4; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <img src="assets/netping_icon_512.png" alt="NetPing app icon">
+    <h1>NetPing</h1>
+    <p class="tagline">Simple, fast network ping for Android. Built for network engineers.</p>
+    <a class="cta disabled" href="#" aria-disabled="true">Get it on Google Play (coming soon)</a>
+  </header>
+
+  <section>
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Gateway ping</h3>
+        <p>Detects your router IP automatically and pings it with one tap.</p>
+      </div>
+      <div class="card">
+        <h3>Summary stats</h3>
+        <p>Sent, received, loss %, min, avg, max and jitter, all in one view.</p>
+      </div>
+      <div class="card">
+        <h3>Live latency graph</h3>
+        <p>See latency in real time. Lost packets are marked in red.</p>
+      </div>
+      <div class="card">
+        <h3>Custom settings</h3>
+        <p>Packet size, interval, timeout and packet count, all adjustable.</p>
+      </div>
+      <div class="card">
+        <h3>Host history</h3>
+        <p>Google DNS, 1.1.1.1, and any host you type are saved for quick reuse.</p>
+      </div>
+      <div class="card">
+        <h3>Themes and languages</h3>
+        <p>Auto, Light and Dark themes. Multiple languages, including English, Urdu and Arabic.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+    <p>
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+    <p style="margin-top:12px">&copy; 2026 NetPing. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
